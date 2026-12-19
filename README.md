@@ -113,7 +113,7 @@ A majority-class baseline achieves 69.41% accuracy and 0.5000 ROC-AUC, with zero
 ## Getting Started
 
 ```bash
-git clone https://github.com/<your-username>/customer-churn-prediction.git
+git clone https://github.com/<youssefmohey999>/customer-churn-prediction.git
 cd customer-churn-prediction
 
 python -m venv .venv
@@ -165,34 +165,9 @@ print(f"Predicted class: {prediction}, churn probability: {churn_probability:.2%
 
 Raw customer data must go through the same encoding and feature engineering used in the notebook before step 1.
 
-## Project Structure
-
-```text
-customer-churn-prediction/
-├── notebooks/
-│   └── churn_prediction.ipynb
-├── models/
-│   └── churn_model.joblib
-├── images/
-│   └── visualizations/
-├── requirements.txt
-├── LICENSE
-├── .gitignore
-└── README.md
-```
-
 ## Technologies
 
-Python, Pandas, NumPy, Scikit-learn, XGBoost, Joblib, Matplotlib, Seaborn, Jupyter Notebook
-
-## Future Improvements
-
-- Deploy the model with Flask or FastAPI.
-- Build an interactive interface with Streamlit.
-- Tune hyperparameters.
-- Explain predictions with SHAP.
-- Monitor performance and data drift.
-- Evaluate fairness across customer groups.
+Python, Pandas, NumPy, Scikit-learn, XGBoost, Joblib, Matplotlib, Seaborn, Jupyter Notebook , Streamlit 
 
 ## License
 
