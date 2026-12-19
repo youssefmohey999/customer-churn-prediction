@@ -176,6 +176,6 @@ Released under the [MIT License](LICENSE).
 ## Author
 
 **Youssef Mohey**, Machine Learning & Data Science
-GitHub: [your-username](https://github.com/your-username) · LinkedIn: [your-profile](https://www.linkedin.com/in/your-profile)
+GitHub: [your-username](https://github.com/youssefmohey999) ·  Whatsapp : +201098769891
 
 If you find this project useful, feel free to ⭐ star the repository!
